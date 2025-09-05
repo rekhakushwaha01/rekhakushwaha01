@@ -5,9 +5,6 @@
 <h1 align="center">Hi 👋, I'm Rekha Kushwaha</h1>
 <h3 align="center">🌐 Web Developer | 💻 Backend Enthusiast | 🧠 DSA Learner</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rekhakushwaha01&label=Profile%20Views&color=0e75b6&style=flat" alt="rekhakushwaha01" />
-</p>
 
 ---
 
