@@ -57,14 +57,6 @@
 
 ---
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rekhakushwaha01&theme=tokyonight&margin-w=15&margin-h=15" alt="GitHub Trophies" />
-</p>
-
----
-
 ### 🛠️ Languages & Tools
 
 <p align="left">
